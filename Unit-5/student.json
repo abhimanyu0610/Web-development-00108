@@ -1,0 +1,18 @@
+
+{
+    "name": "Abhimanyu Prashant Singh",
+    "about": "I am a B.Tech CSE (AI/ML) student at Rungta University. I am passionate about programming, Artificial Intelligence and Software Development. I enjoy learning new technologies and building projects.",
+    "course": "B.Tech CSE (AI/ML)",
+    "university": "Rungta University",
+    "location": "Bhilai, Chhattisgarh",
+    "skills": [
+        "HTML",
+        "CSS",
+        "JavaScript",
+        "Python",
+        "MySQL",
+        "C++"
+    ],
+    "email": "Add your email here",
+    "phone": "Add your phone number here"
+}

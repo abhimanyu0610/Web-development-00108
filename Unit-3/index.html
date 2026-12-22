@@ -1,0 +1,148 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Information Card</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: linear-gradient(135deg, #dbeafe, #e0e7ff);
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 20px;
+        }
+
+        .student-card {
+            width: 350px;
+            background: white;
+            border-radius: 18px;
+            overflow: hidden;
+            box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+            text-align: center;
+            transition: 0.3s;
+        }
+
+        .student-card:hover {
+            transform: translateY(-8px);
+        }
+
+        .card-header {
+            background: #2563eb;
+            color: white;
+            padding: 25px;
+        }
+
+        .card-header h2 {
+            font-size: 23px;
+        }
+
+        .profile-img {
+            width: 120px;
+            height: 120px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 5px solid white;
+            margin-top: -10px;
+        }
+
+        .student-details {
+            padding: 20px;
+        }
+
+        .student-details h2 {
+            color: #1e40af;
+            margin: 10px 0;
+        }
+
+        .student-details p {
+            color: #475569;
+            margin: 12px 0;
+            font-size: 15px;
+        }
+
+        .student-details strong {
+            color: #1e293b;
+        }
+
+        .tag {
+            display: inline-block;
+            background: #dbeafe;
+            color: #1d4ed8;
+            padding: 8px 14px;
+            border-radius: 20px;
+            margin: 5px;
+            font-size: 13px;
+        }
+
+        .card-footer {
+            background: #eff6ff;
+            padding: 15px;
+            color: #2563eb;
+            font-weight: bold;
+        }
+
+        @media (max-width: 480px) {
+            .student-card {
+                width: 100%;
+                max-width: 350px;
+            }
+
+            .card-header h2 {
+                font-size: 20px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="student-card">
+
+        <div class="card-header">
+            <h2>STUDENT INFORMATION</h2>
+        </div>
+
+        <img src="rv.png.jpeg"
+             alt="Student Profile"
+             class="profile-img">
+
+        <div class="student-details">
+
+            <h2>Abhimanyu Prashant Singh</h2>
+
+            <p><strong>Course:</strong> B.Tech CSE (AI/ML)</p>
+
+            <p><strong>University:</strong> Rungta University</p>
+
+            <p><strong>Location:</strong> Patna, Bihar</p>
+
+            <p><strong>Enrollment No:</strong> 00108</p>
+
+            <p><strong>Skills:</strong></p>
+
+            <span class="tag">HTML</span>
+            <span class="tag">CSS</span>
+            <span class="tag">Python</span>
+            <span class="tag">C++</span>
+
+        </div>
+
+        <div class="card-footer">
+            B.Tech Student | 2026
+        </div>
+
+    </div>
+
+</body>
+</html>

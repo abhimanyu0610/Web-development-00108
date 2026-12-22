@@ -1,0 +1,60 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Event Registration - Abhimanyu</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <h1>Online Event Registration</h1>
+        <p class="subtitle">Welcome! Register yourself for the event.</p>
+
+        <form action="#" method="post">
+
+            <label for="name">Full Name</label>
+            <input type="text" id="name" name="name"
+                   placeholder="Abhimanyu Prashant Singh" required>
+
+            <label for="email">Email Address</label>
+            <input type="email" id="email" name="email"
+                   placeholder="Enter your email" required>
+
+            <label for="phone">Phone Number</label>
+            <input type="tel" id="phone" name="phone"
+                   placeholder="Enter phone number" required>
+
+            <label for="dob">Date of Birth</label>
+            <input type="date" id="dob" name="dob" required>
+
+            <label for="event">Select Event Category</label>
+            <select id="event" name="event" required>
+                <option value="">Choose an event</option>
+                <option>Web Development Workshop</option>
+                <option>AI and Machine Learning</option>
+                <option>Technical Seminar</option>
+                <option>Programming Competition</option>
+            </select>
+
+            <div class="terms">
+                <input type="checkbox" id="terms" required>
+                <label for="terms">I agree to the Terms and Conditions</label>
+            </div>
+
+            <div class="buttons">
+                <button type="submit">Submit</button>
+                <button type="reset" class="reset">Reset</button>
+            </div>
+
+        </form>
+
+        <footer>
+            <p>Created by Abhimanyu Prashant Singh</p>
+        </footer>
+    </div>
+
+</body>
+</html>
